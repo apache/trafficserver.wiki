@@ -1,5 +1,5 @@
 # Introduction
-GoDaddy has generously contributed a set of hosts on which we can run CI. The CI runs on a per-PR basis as well as on per-branch basis as changes get merged into those branches. The CI is implemented using Jenkins. This page documents how contributors to Traffic Server can interact with the CI system.
+GoDaddy has generously contributed a set of hosts on which we run our CI. The CI runs on a per-PR basis as well as on per-branch basis as changes get merged into those branches. The CI is implemented using Jenkins. This page documents how contributors to Traffic Server can interact with the CI system.
 
 # CI for a PR
 
