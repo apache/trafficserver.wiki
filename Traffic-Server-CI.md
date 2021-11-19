@@ -51,6 +51,13 @@ Then have your browser render the docs by clicking on the `index.html` link:
 
 ![DocsBuildIndex](images/ci/screenshots/click_on_index_html_annotated.png)
 
+### Clang Analyzer Report
+
+If a clang-analyzer build fails for a PR, then it generates a report which can be interacted with via your browser. The HTML and supporting resources for that report are exported as a build artifact. Viewing it is very similar to viewing the rendered docs artifacts described above. Navigate to the failed clang-analyzer build from the PR and click on the `index.html` from the Build Artifacts of the clang-analyzer build.
+
+# Branch Coverage
+
+
 # Volunteers
 
 The following people developed the Traffic Server CI system (listed in alphabetical order):
