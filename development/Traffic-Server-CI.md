@@ -74,6 +74,32 @@ From there, follow the output link and click on the `index.html` link to view th
 
 ![JenkinsBranchIndexCoverage](images/ci/screenshots/jenkins_coverage_output_annotated.png)
 
+# Docker Images
+
+The docker images used in CI are publicly available. This means that you can run a local autest or docs build, for example, in a container from the same image CI uses. This can be helpful for locally replicating and fixing build issues seen in CI.
+
+    # The following steps assume you have docker installed in your system.
+    
+    # Pull the docker image from CI.
+    docker pull controller.trafficserver.org/ats/centos:8
+    
+    # Create and enter a running container for that image.
+    docker run -it -u 1200:1200 --init --cap-add=SYS_PTRACE --network=host \
+       controller.trafficserver.org/ats/centos:8 /bin/bash
+    
+    # Now, from the bash shell in that container, build Traffic Server:
+    cd
+    git clone https://github.com/apache/trafficserver.git
+    cd trafficserver
+    autoreconf -fi && ./configure --with-openssl=/opt/openssl-quic --enable-experimental-plugins --enable-example-plugins --prefix=/tmp/ats --enable-werror --enable-debug --enable-wccp --enable-luajit && make -j4 install
+    
+    # Now run the tests. 
+    cd tests
+    
+    # Replace <some_test> with the substring for the test, such 
+    # as traffic_dump, or the like:
+    ./autest.sh --ats-bin /tmp/ats/bin/ --sandbox /tmp/sandbox -f <some_test>
+
 # Volunteers
 
 The following people developed the Traffic Server CI system (listed in alphabetical order):
