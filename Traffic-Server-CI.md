@@ -25,7 +25,7 @@ If the CI is failing and you would like to view the details of the failed job, f
 
 Only jobs that have completed will show up on the main page of the Pipeline job. To view running jobs, click on the "Console Output" link on the sidebar of the Pipeline job. Scroll to the running build of interest and click on that link to access the running job. The following image demonstrates accessing the running autest job from the Console Output of a PR:
 
-![PipelineConsoleOutput](images/ci/screenshots/ Details_Console_Annotated.png)
+![PipelineConsoleOutput](images/ci/screenshots/Details_Console_Annotated.png)
 
 # Volunteers
 
