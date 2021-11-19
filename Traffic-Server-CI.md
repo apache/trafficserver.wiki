@@ -72,7 +72,7 @@ From that coverage project, view the "Last Successful Artifacts":
 
 From there, follow the output link and click on the `index.html` link to view the rendered report:
 
-![JenkinsBranchIndexCoverage](images/ci/screenshots/jenkins_coverage_output_annotated.png
+![JenkinsBranchIndexCoverage](images/ci/screenshots/jenkins_coverage_output_annotated.png)
 
 # Volunteers
 
