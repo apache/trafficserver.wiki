@@ -4,7 +4,7 @@ GoDaddy has generously contributed a set of hosts on which we run our CI. The CI
 # CI for a PR
 
 ## PR View
-When a contributor submits an Apache Traffic Server PR, Github is configured via a [web hook](https://docs.github.com/en/developers/webhooks-and-events/webhooks/about-webhooks) to send a POST request to the Jenkins controller. The controller then kicks off a [build](https://www.jenkins.io/doc/book/glossary/#build) of the Github PR [Pipeline](https://www.jenkins.io/doc/book/glossary/#pipeline) which starts the builds associated with CI for that PR. The status of those builds are communicated back to Github as they run and complete. The CI results are displayed in Github's PR page with something that looks like this:
+When a contributor submits an Apache Traffic Server PR, Github is configured via a [web hook](https://docs.github.com/en/developers/webhooks-and-events/webhooks/about-webhooks) to send a POST request to the Jenkins controller. The controller then kicks off a [build](https://www.jenkins.io/doc/book/glossary/#build) of the Github PR [Pipeline](https://www.jenkins.io/doc/book/glossary/#pipeline) which starts the builds associated with the CI for that PR. The status of those builds are communicated back to Github as they run and complete. The CI results are displayed in Github's PR page with something that looks like this:
 
 ![PR_CI_view](images/ci/screenshots/PR_Job_List_Annotated.png)
 
