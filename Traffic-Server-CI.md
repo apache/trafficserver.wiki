@@ -39,7 +39,7 @@ If the autest CI job for a PR has failed, you'll want to first look at the conso
 
 ### Rendered Docs
 
-Traffic Server documentation is written and built using the [Sphinx](https://www.sphinx-doc.org/en/master/) framework. Many PRs do not change Traffic Server documentation. For such PRs, the CI docs build do not run, thereby saving CI resources. If the PR does modify the docs, however, then the docs are built via Sphinx. If the build fails, then see the previous section on viewing CI builds to view the docs console output which will contain the Sphinx error. If the build successfully completes, then you or the reviewers of your PR can view the rendered Sphinx html docs as a build artifact of the docs build. Navigate to the docs build for your PR and click on the Build Artifacts link:
+Traffic Server documentation is written and built using the [Sphinx](https://www.sphinx-doc.org/en/master/) framework. Many PRs do not change Traffic Server documentation. For such PRs, the CI docs build do not run, thereby saving CI resources. If the PR does modify the docs, however, then the docs are built via Sphinx. If the build fails, then see the previous section on viewing CI builds to navigate to the docs console output which will contain the Sphinx error. If the build successfully completes, then you or the reviewers of your PR can view the rendered Sphinx HTML docs as a build artifact of the docs build. Navigate to the docs build for your PR and click on the Build Artifacts link:
 
 ![DocsBuildArtifacts](images/ci/screenshots/docs_build_artifacts.png)
 
