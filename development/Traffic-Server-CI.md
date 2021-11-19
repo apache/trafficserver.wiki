@@ -86,4 +86,4 @@ The following people developed the Traffic Server CI system (listed in alphabeti
 
 # Communicating Issues
 
-If you have suggestions or there are any issues with the CI (i.e., if CI is unresponsive or down or a test has started failing unrelated to a change in a PR), please communicate either in Slack via the `#traffic-server` channel or [file an issue](https://github.com/apache/trafficserver/issues/new) describing what is wrong.
+If you have suggestions or there are any issues with the CI (i.e., if CI is unresponsive or down, or a test has started failing unrelated to a change in a PR), please communicate either in Slack via the `#traffic-server` channel or [file an issue](https://github.com/apache/trafficserver/issues/new) describing what is wrong.
