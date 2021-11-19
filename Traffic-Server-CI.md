@@ -57,7 +57,7 @@ If a clang-analyzer build fails for a PR, then it generates a report which can b
 
 # Test Coverage
 
-Traffic Server automated tests are made up of [Catch](https://github.com/catchorg/Catch2) unit tests, so-called "regression" integration tests, and end-to-end AuTests. Whenever a change is merged into one of our supported branches (master, 9.2.x, etc.), then CI runs a suite of builds and tests to verify aspects of that branch. One of the outputs of those branch runs is an [lcov](http://ltp.sourceforge.net/coverage/lcov.php) coverage report which displays test coverage of the various automated tests run in CI. To access the coverage report, navigate to our CI's Jenkins page at [https://jenkins.trafficserver.org]. Then select the tab for the branch whose test coverage you are interested in:
+Traffic Server automated tests are made up of [Catch](https://github.com/catchorg/Catch2) unit tests, so-called "regression" integration tests, and end-to-end AuTests. Whenever a change is merged into one of our supported branches (master, 9.2.x, etc.), then CI runs a suite of builds and tests to verify aspects of that branch. One of the outputs of those branch runs is an [lcov](http://ltp.sourceforge.net/coverage/lcov.php) coverage report which displays test coverage of the various automated tests run in CI. To access the coverage report, navigate to our CI's Jenkins page at https://jenkins.trafficserver.org. Then select the tab for the branch whose test coverage you are interested in:
 
 ![JenkinsBranchTags](images/ci/screenshots/jenkins_home.png)
 
@@ -69,7 +69,10 @@ From that coverage project, view the "Last Successful Artifacts":
 
 ![JenkinsBranchCoverage](images/ci/screenshots/jenkins_coverage.png)
 
-From there, follow the output link and click on the `index.html` link to view the rendered report.
+
+From there, follow the output link and click on the `index.html` link to view the rendered report:
+
+![JenkinsBranchIndexCoverage](images/ci/screenshots/jenkins_coverage_output_annotated.png
 
 # Volunteers
 
