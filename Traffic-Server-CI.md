@@ -35,7 +35,7 @@ Various projects produce build artifacts that can be helpful when reviewing a PR
 
 If the autest CI job for a PR has failed, you'll want to first look at the console output for that failed autest build. To navigate to the failed autest build from your Github PR, see the previous section on viewing CI builds. Once you are at the failed CI build, you can view the autest output and its failure messages by following the Console Output link in the side bar. The AuTest sandbox, which has the output of the various processes that make up the failed test and the ATS configuration, can be found by following the "Build Artifacts" link on the autest build page. It will look something like this:
 
-[AuTest Build Artifacts](images/ci/screenshots/failed_autest_job_annotated.png)
+![AuTest Build Artifacts](images/ci/screenshots/failed_autest_job_annotated.png)
 
 ### Rendered Docs
 
