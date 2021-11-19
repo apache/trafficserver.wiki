@@ -8,6 +8,15 @@ When a contributor files an Apache Traffic Server PR, Github is configured via a
 
 ![PR_CI_view](images/ci/screenshots/PR_Job_List_Annotated.png)
 
+For Github PRs, the CI will run the jobs in two stages:
+
+1. Docs, RAT, clang-format
+1. OS builds, clang-analyzer, autests
+
+The first phase runs quickly and functions as a sanity check on basic aspects of the patch. The second phase only runs if the first phase completes successfully.
+
+The Jenkins Pipeline job that runs the various jobs associated with testing the PR (docs, RAT, autest, etc.), is very thin in Jenkins. The majority of the configuration for the job is checked in as Pipeline (Groovy) scripts and can be found at [apache/trafficserver-ci](https://github.com/apache/trafficserver-ci/tree/main/jenkins/github)
+
 # Volunteers
 
 The following people developed the Traffic Server CI system (listed in alphabetical order):
