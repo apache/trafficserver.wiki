@@ -27,7 +27,7 @@ ASAN build with clang
     LUAJIT_CFLAGS=-Wno-unused-command-line-argument CC=/bin/clang CXX=/bin/clang++ CLANG_TIDY=/bin/clang-tidy ../configure --prefix=/opt/ats --enable-ccache --enable-werror --enable-experimental-plugins --enable-example-plugins --with-quiche=/opt/quiche --enable-asan --enable-expensive-tests
 
 # Configuring trafficserver with HTTP/3 support
-You will need to generate TLS certificates (see below) if you don't have any already
+You will need to generate TLS certificates (see below) if you don't have any already.  Below is an example configuration that will work with the benchmarking example below.
 
     ETC_DIR=/opt/ats/etc/trafficserver
     RECORDS_CONFIG=$ETC_DIR/records.config
@@ -43,3 +43,15 @@ You will need to generate TLS certificates (see below) if you don't have any alr
     echo "dest_ip=* ssl_cert_name=$ETC_DIR/localhost.crt ssl_key_name=$ETC_DIR/localhost.key" >> $ETC_DIR/ssl_multicert.config
 
 # Generating TLS certificates
+
+# Benchmarking HTTP/3
+Start ATS
+
+    /opt/ats/bin/trafficserver start
+Test one request
+
+    /opt/bin/curl --http3 https://127.0.0.1:4443/cache/1024
+
+Run h2load
+
+    /opt/bin/h2load -n 500000 -c 100 --npn-list=h3 https://127.0.0.1:4443/cache/1024/asdfasdf
