@@ -13,8 +13,7 @@ There will be HTTTP/3 versions of curl and h2load under the /opt/bin directory
     git clone git@github.com:apache/trafficserver.git
     cd trafficserver
     git checkout -b 10-Dev
-    cd tools
-    ./build_h3_tools.sh
+    ./toos/build_h3_tools.sh
 
 ## 3. Building trafficserver with HTTP/3 support
     mkdir target
