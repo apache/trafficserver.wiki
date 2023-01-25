@@ -87,7 +87,7 @@ Start ATS
     /opt/ats/bin/trafficserver start
 Test one request
 
-    /opt/bin/curl --http3 https://127.0.0.1:4443/cache/1024
+    /opt/bin/curl -k --http3 https://127.0.0.1:4443/cache/1024
 
 Run h2load
 
