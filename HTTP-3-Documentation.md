@@ -2,7 +2,7 @@
 ## Install package dependencies
 Fedora or RHEL
 
-    sudo dnf -y install libev-devel jemalloc-devel python2-devel install libxml2-devel c-ares-devel libevent-devel jansson-devel zlib-devel systemd-devel
+    sudo dnf -y install libev-devel jemalloc-devel python2-devel libxml2-devel c-ares-devel libevent-devel jansson-devel zlib-devel systemd-devel
 Ubuntu
 
     sudo apt -y install libev-dev libjemalloc-dev python2-dev libxml2-dev libpython2-dev libc-ares-dev libsystemd-dev libevent-dev libjansson-dev zlib1g-dev
