@@ -1,23 +1,26 @@
 # Building the HTTP/3 tools and libraries
-These steps assume you already have development packages for building Traffic Server.
+## 1. Installing packages to build Traffic Server
+Fedora 37
 
-## 1. Install package dependencies
-Fedora or RHEL
+    sudo dnf -y install ccache make pkgconfig bison flex gcc-c++ clang autoconf automake libtool sudo git rpm-build distcc-server file wget openssl hwloc nghttp2 libnghttp2-devel sudo git rpm-build distcc-server file wget openssl hwloc nghttp2 libnghttp2-devel sudo git rpm-build distcc-server file wget openssl hwloc nghttp2 libnghttp2-devel ImageMagick-devel ImageMagick-c++-devel hiredis-devel zlib-devel libmaxminddb-devel perl-ExtUtils-MakeMaker perl-Digest-SHA perl-URI curl tcl-devel java python3 httpd-tools procps-ng nmap-ncat python3-pip python3-gunicorn python3-requests python3-devel python3-psutil telnet golang openssl-devel pcre-devel initscripts
 
-    sudo dnf -y install libev-devel jemalloc-devel python2-devel libxml2-devel c-ares-devel libevent-devel jansson-devel zlib-devel systemd-devel
+## 2. Install package dependencies for HTTP/3 tools
+Fedora 37
+
+    sudo dnf -y install libev-devel jemalloc-devel python2-devel libxml2-devel c-ares-devel libevent-devel jansson-devel zlib-devel systemd-devel cargo cmake perl-FindBin
 Ubuntu
 
-    sudo apt -y install libev-dev libjemalloc-dev python2-dev libxml2-dev libpython2-dev libc-ares-dev libsystemd-dev libevent-dev libjansson-dev zlib1g-dev
+    sudo apt -y install libev-dev libjemalloc-dev python2-dev libxml2-dev libpython2-dev libc-ares-dev libsystemd-dev libevent-dev libjansson-dev zlib1g-dev cargo cmake
 
-## 2. Build and install the HTTP/3 tools and libraries
+## 3. Build and install the HTTP/3 tools and libraries
 There will be HTTTP/3 versions of curl and h2load under the /opt/bin directory
 
-    git clone git@github.com:apache/trafficserver.git
+    git clone git@github.com:apache/trafficserver.git || git clone https://github.com/apache/trafficserver.git
     cd trafficserver
     git checkout -b 10-Dev origin/10-Dev
     ./tools/build_h3_tools.sh
 
-## 3. Building trafficserver with HTTP/3 support
+## 4. Building trafficserver with HTTP/3 support
     autoreconf -if
     mkdir target
     cd target
@@ -34,7 +37,7 @@ build and install
 
     make -j install
 
-## 4. Configuring trafficserver with HTTP/3 support
+## 5. Configuring trafficserver with HTTP/3 support
 You will need to generate TLS certificates (see below) if you don't have any already.  Below is an example configuration that will work with the benchmarking example.
 
     ETC_DIR=/opt/ats/etc/trafficserver
@@ -49,7 +52,7 @@ You will need to generate TLS certificates (see below) if you don't have any alr
     echo map / http://127.0.0.1/ @plugin=generator.so >> $REMAP_CONFIG
     echo "dest_ip=* ssl_cert_name=$ETC_DIR/localhost.crt ssl_key_name=$ETC_DIR/localhost.key" >> $ETC_DIR/ssl_multicert.config
 
-## 5. Generating TLS certificates
+## 6. Generating TLS certificates
 Create a certificate configuration file
 
     tee -a apache.conf << EOF
@@ -78,7 +81,7 @@ Create the private and public keys and move them to Traffic Server's configurati
     mv private-key.pem $ETC_DIR/localhost.key
     mv cert.pem $ETC_DIR/localhost.crt
 
-## 6. Benchmarking HTTP/3
+## 7. Benchmarking HTTP/3
 Start ATS
 
     /opt/ats/bin/trafficserver start
