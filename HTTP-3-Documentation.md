@@ -10,7 +10,7 @@ cd trafficserver/tools
 ./build_h3_tools.sh
 # There will be HTTTP/3 versions of curl and h2load under the /opt/bin directory
 
-Building trafficserver with HTTP/3 support:
+# Building trafficserver with HTTP/3 support
 mkdir target
 cd target
 # gcc build
