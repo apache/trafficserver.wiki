@@ -1,4 +1,30 @@
-# Building the HTTP/3 tools and libraries
+# Building ATS with HTTP/3 support using Docker images
+## 1. Build the Docker image (_**Work in progress, don't use yet**_)
+Fedora 37
+
+    git clone git@github.com:apache/trafficserver-ci.git
+    cd trafficserver-ci
+    cd docker/http3/fedora37
+    sed -i "s/UID=1000/UID=$(id -u)/" Dockerfile
+    sed -i "s/GID=1000/GID=$(id -g)/" Dockerfile
+    sed -i "s/username/$(whoami)/" Dockerfile
+    docker-compose up -d
+
+ssh config
+
+    echo -e "\nHost fedora_h3" >> ~/.ssh/config
+    echo "HostName localhost" >> ~/.ssh/config
+    echo "Port 666" >> ~/.ssh/config
+
+ssh to Docker
+
+    ssh fedora_h3
+
+Jump to [Section 3](https://github.com/apache/trafficserver/wiki/HTTP-3-Documentation/_edit#3-build-and-install-the-http3-tools-and-libraries) below and continue with those steps.
+
+***
+
+# Building the HTTP/3 tools and libraries form scratch
 ## 1. Installing packages to build Traffic Server
 Fedora 37
 
@@ -24,7 +50,9 @@ There will be HTTTP/3 versions of curl and h2load under the /opt/bin directory
     git clone git@github.com:apache/trafficserver.git || git clone https://github.com/apache/trafficserver.git
     cd trafficserver
     git checkout -b 10-Dev origin/10-Dev
-    ./tools/build_h3_tools.sh
+    cd tools
+    ./build_h3_tools.sh
+    cd ..
 
 ## 4. Building trafficserver with HTTP/3 support
     autoreconf -if
