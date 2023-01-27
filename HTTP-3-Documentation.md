@@ -20,7 +20,7 @@ ssh to Docker
 
     ssh fedora_h3
 
-Jump to [Section 3](https://github.com/apache/trafficserver/wiki/HTTP-3-Documentation/_edit#3-build-and-install-the-http3-tools-and-libraries) below and continue with those steps.
+Jump to [Section 3](https://github.com/apache/trafficserver/wiki/HTTP-3-Documentation#3-build-and-install-the-http3-tools-and-libraries) below and continue with those steps.
 
 ***
 
