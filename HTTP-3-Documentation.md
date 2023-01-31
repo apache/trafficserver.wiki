@@ -1,29 +1,3 @@
-# Building ATS with HTTP/3 support using Docker images
-## 1. Build the Docker image (_**Work in progress, don't use yet**_)
-Fedora 37
-
-    git clone git@github.com:apache/trafficserver-ci.git
-    cd trafficserver-ci
-    cd docker/http3/fedora37
-    sed -i "s/UID=1000/UID=$(id -u)/" Dockerfile
-    sed -i "s/GID=1000/GID=$(id -g)/" Dockerfile
-    sed -i "s/username/$(whoami)/" Dockerfile
-    docker-compose up -d
-
-ssh config
-
-    echo -e "\nHost fedora_h3" >> ~/.ssh/config
-    echo "HostName localhost" >> ~/.ssh/config
-    echo "Port 666" >> ~/.ssh/config
-
-ssh to Docker
-
-    ssh fedora_h3
-
-Jump to [Section 3](https://github.com/apache/trafficserver/wiki/HTTP-3-Documentation#3-build-and-install-the-http3-tools-and-libraries) below and continue with those steps.
-
-***
-
 # Building the HTTP/3 tools and libraries form scratch
 ## 1. Installing packages to build Traffic Server
 Fedora 37
@@ -170,3 +144,31 @@ Unlike HTTP/1.x and HTTP/2, there is only `Http3Session` (no `Http3ClientTransac
 Similarly, `HQTransaction` is a super class for all HTTP transactions that runs on QUIC Connection (or HTTP/3 session). HTTP/0.9 is supported for the same reason as `Http09Session`. All transactions inherit ProxyTransaction, and the interface between `HttpSM` and each transaction is `VConnection` (`VIO`).
 
 <img width="922" alt="image" src="https://user-images.githubusercontent.com/153144/215620221-6dac97f7-46d1-438d-b4ef-2e4f0f119b3e.png">
+
+
+***
+
+# Building ATS with HTTP/3 support using Docker images
+## 1. Build the Docker image (_**Work in progress, don't use yet**_)
+Fedora 37
+
+    git clone git@github.com:apache/trafficserver-ci.git
+    cd trafficserver-ci
+    cd docker/http3/fedora37
+    sed -i "s/UID=1000/UID=$(id -u)/" Dockerfile
+    sed -i "s/GID=1000/GID=$(id -g)/" Dockerfile
+    sed -i "s/username/$(whoami)/" Dockerfile
+    docker-compose up -d
+
+ssh config
+
+    echo -e "\nHost fedora_h3" >> ~/.ssh/config
+    echo "HostName localhost" >> ~/.ssh/config
+    echo "Port 666" >> ~/.ssh/config
+
+ssh to Docker
+
+    ssh fedora_h3
+
+Jump to [Section 3](https://github.com/apache/trafficserver/wiki/HTTP-3-Documentation#3-build-and-install-the-http3-tools-and-libraries) below and continue with those steps.
+
