@@ -131,6 +131,8 @@ You should see output like this below
     time to 1st byte:    54.53ms    105.88ms     75.15ms     11.71ms    69.00%
     req/s           :     586.36      623.81      595.43        8.92    83.00%
 
+***
+
 # Design
 
 HTTP/3 is implemented by ourselves although Quiche has HTTP/3 implementation, because we want to have full control on this part.
@@ -144,6 +146,19 @@ Unlike HTTP/1.x and HTTP/2, there is only `Http3Session` (no `Http3ClientTransac
 Similarly, `HQTransaction` is a super class for all HTTP transactions that runs on QUIC Connection (or HTTP/3 session). HTTP/0.9 is supported for the same reason as `Http09Session`. All transactions inherit ProxyTransaction, and the interface between `HttpSM` and each transaction is `VConnection` (`VIO`).
 
 <img width="922" alt="image" src="https://user-images.githubusercontent.com/153144/215620221-6dac97f7-46d1-438d-b4ef-2e4f0f119b3e.png">
+
+
+## NetVConnection & Mix-in
+
+Although SSLNetVConnection and QUICNetVConnection have similarity in terms of secure connection that uses TLS, underlying implementations are completely different and it's difficult to have a common super class due to historical complicated implementation SSLNetVConnection that involves even UnixNetVConnection.
+
+Also, many components relating TLS assume that TLS is only available on SSLNetVConnection and it's always possible to cast a NetVConection to SSLNetVConnection. This is no longer true with QUIC support.
+
+Several mix-in classes were introduced to resolve this complexity and hard dependency. With this design, we never want to cast a NetVConnection instance to SSLNetVConnection nor QUICNetVConnection. You should always check if a specific feature you need is available instead. However, we also have interfaces/abstract classes for components that depend on QUIC transport. For example, HTTP/3 requires QUIC by design. You can use those QUIC specific abstract classes from components for HTTP/3. But again, even in HTTP/3 module, you should not use QUICNetVConnection directly. This allows us to test HTTP/3 module without having real QUIC connections.
+
+You may see code that against this design because refactoring is not completed. We may have to violate the design sometimes because of that, but the violation should not be permanent.
+
+<img width="1125" alt="image" src="https://user-images.githubusercontent.com/153144/216736569-d5ac10aa-e422-4f70-bb8c-bf9984eb716d.png">
 
 
 ***
