@@ -49,14 +49,14 @@ build and install
 You will need to generate TLS certificates (see below) if you don't have any already.  Below is an example configuration that will work with the benchmarking example.
 
     ETC_DIR=/opt/ats/etc/trafficserver
-    RECORDS_CONFIG=$ETC_DIR/records.config
+    RECORDS_CONFIG=$ETC_DIR/records.yaml
     REMAP_CONFIG=$ETC_DIR/remap.config
     sed -i 's/8080 8080:ipv6/8080 4443:ssl 4443:quic/' $RECORDS_CONFIG
-    echo "CONFIG proxy.config.udp.threads INT 1" >> $RECORDS_CONFIG
-    echo "CONFIG proxy.config.diags.show_location INT 2" >> $RECORDS_CONFIG
-    echo "CONFIG proxy.config.quic.initial_max_streams_bidi_in INT 100000" >> $RECORDS_CONFIG
-    echo "CONFIG proxy.config.quic.initial_max_streams_bidi_out INT 100000" >> $RECORDS_CONFIG
-    sed -i 's/CONFIG proxy.config.http.insert_response_via_str INT 0/CONFIG proxy.config.http.insert_response_via_str INT 3/' $RECORDS_CONFIG
+    /opt/ats/bin/traffic_ctl config set proxy.config.udp.threads 1 -c $RECORDS_CONFIG
+    /opt/ats/bin/traffic_ctl config set proxy.config.diags.show_location 2 -c $RECORDS_CONFIG
+    /opt/ats/bin/traffic_ctl config set proxy.config.quic.initial_max_streams_bidi_in 100000 -c $RECORDS_CONFIG
+    /opt/ats/bin/traffic_ctl config set proxy.config.quic.initial_max_streams_bidi_out 100000 -c $RECORDS_CONFIG
+    /opt/ats/bin/traffic_ctl config set proxy.config.http.insert_response_via_str 3 -u -c $RECORDS_CONFIG
     echo map / http://127.0.0.1/ @plugin=generator.so >> $REMAP_CONFIG
     echo "dest_ip=* ssl_cert_name=$ETC_DIR/localhost.crt ssl_key_name=$ETC_DIR/localhost.key" >> $ETC_DIR/ssl_multicert.config
 
