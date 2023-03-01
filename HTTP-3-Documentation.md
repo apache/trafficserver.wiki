@@ -51,7 +51,7 @@ You will need to generate TLS certificates (see below) if you don't have any alr
     ETC_DIR=/opt/ats/etc/trafficserver
     RECORDS_CONFIG=$ETC_DIR/records.yaml
     REMAP_CONFIG=$ETC_DIR/remap.config
-    sed -i 's/8080 8080:ipv6/8080 4443:ssl 4443:quic/' $RECORDS_CONFIG
+    /opt/ats/bin/traffic_ctl config set proxy.config.http.server_ports "8080 4443:ssl 4443:quic" -c $RECORDS_CONFIG
     /opt/ats/bin/traffic_ctl config set proxy.config.udp.threads 1 -c $RECORDS_CONFIG
     /opt/ats/bin/traffic_ctl config set proxy.config.diags.show_location 2 -c $RECORDS_CONFIG
     /opt/ats/bin/traffic_ctl config set proxy.config.quic.initial_max_streams_bidi_in 100000 -c $RECORDS_CONFIG
