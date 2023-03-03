@@ -18,6 +18,9 @@ Ubuntu
 
     sudo apt -y install libev-dev libjemalloc-dev python2-dev libxml2-dev libpython2-dev libc-ares-dev libsystemd-dev libevent-dev libjansson-dev zlib1g-dev cargo cmake
 
+You'll also need rust and cargo to build Quiche on next step. You may be able to install them by using package managers such as dnf or apt, but rust installed by those package manager may be too old. You need a quite new version of rust to satisfy Quiche's requirement. One of the ways to install the latest version of rust is using rustup. See https://rustup.rs for the detail.
+
+
 ## 3. Build and install the HTTP/3 tools and libraries
 There will be HTTTP/3 versions of curl and h2load under the /opt/bin directory
 
