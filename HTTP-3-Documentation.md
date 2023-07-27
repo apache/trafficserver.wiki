@@ -41,11 +41,11 @@ gcc configure
     ../configure --prefix=/opt/ats --enable-ccache --enable-werror --enable-experimental-plugins --enable-example-plugins --with-quiche=/opt/quiche --enable-expensive-tests --with-openssl=/opt/boringssl
 ASAN and clang configure
 
-    LUAJIT_CFLAGS=-Wno-unused-command-line-argument CC=/bin/clang CXX=/bin/clang++ CLANG_TIDY=/bin/clang-tidy ../configure --prefix=/opt/ats --enable-ccache --enable-werror --enable-experimental-plugins --enable-example-plugins --with-quiche=/opt/quiche --enable-asan --enable-expensive-tests
+    LUAJIT_CFLAGS=-Wno-unused-command-line-argument CC=/bin/clang CXX=/bin/clang++ CLANG_TIDY=/bin/clang-tidy ../configure --prefix=/opt/ats --enable-ccache --enable-werror --enable-experimental-plugins --enable-example-plugins --with-quiche=/opt/quiche  --with-openssl=/opt/boringssl --enable-asan --enable-expensive-tests
 
 build and install
 
-    make -j install
+    make -j && make install
 
 ## 5. Configuring trafficserver with HTTP/3 support
 You will need to generate TLS certificates (see below) if you don't have any already.  Below is an example configuration that will work with the benchmarking example.
