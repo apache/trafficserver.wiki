@@ -1,6 +1,6 @@
 # Building the HTTP/3 tools and libraries form scratch
 ## 1. Installing packages to build Traffic Server
-Fedora 37
+Fedora 37-38
 
     sudo dnf -y install ccache make pkgconfig bison flex gcc-c++ clang autoconf automake libtool sudo git rpm-build distcc-server file wget openssl hwloc nghttp2 libnghttp2-devel sudo git rpm-build distcc-server file wget openssl hwloc nghttp2 libnghttp2-devel sudo git rpm-build distcc-server file wget openssl hwloc nghttp2 libnghttp2-devel ImageMagick-devel ImageMagick-c++-devel hiredis-devel zlib-devel libmaxminddb-devel perl-ExtUtils-MakeMaker perl-Digest-SHA perl-URI curl tcl-devel java python3 httpd-tools procps-ng nmap-ncat python3-pip python3-gunicorn python3-requests python3-devel python3-psutil telnet golang openssl-devel pcre-devel initscripts
 
@@ -11,7 +11,7 @@ Ubuntu
     sudo apt-get -y install libunwind-dev
 
 ## 2. Install package dependencies for HTTP/3 tools
-Fedora 37
+Fedora 37-38
 
     sudo dnf -y install libev-devel jemalloc-devel python2-devel libxml2-devel c-ares-devel libevent-devel jansson-devel zlib-devel systemd-devel cargo cmake perl-FindBin
 Ubuntu
