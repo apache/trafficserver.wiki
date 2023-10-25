@@ -1,6 +1,6 @@
 # Building the HTTP/3 tools and libraries form scratch
 ## 1. Installing packages to build Traffic Server
-Fedora 37-38
+Fedora 37-39
 
     sudo dnf -y install ccache make pkgconfig bison flex gcc-c++ clang autoconf automake libtool sudo git rpm-build distcc-server file wget openssl hwloc nghttp2 libnghttp2-devel sudo git rpm-build distcc-server file wget openssl hwloc nghttp2 libnghttp2-devel sudo git rpm-build distcc-server file wget openssl hwloc nghttp2 libnghttp2-devel ImageMagick-devel ImageMagick-c++-devel hiredis-devel zlib-devel libmaxminddb-devel perl-ExtUtils-MakeMaker perl-Digest-SHA perl-URI curl tcl-devel java python3 httpd-tools procps-ng nmap-ncat python3-pip python3-gunicorn python3-requests python3-devel python3-psutil telnet golang openssl-devel pcre-devel initscripts
 
@@ -11,7 +11,7 @@ Ubuntu
     sudo apt-get -y install libunwind-dev
 
 ## 2. Install package dependencies for HTTP/3 tools
-Fedora 37-38
+Fedora 37-39
 
     sudo dnf -y install libev-devel jemalloc-devel python2-devel libxml2-devel c-ares-devel libevent-devel jansson-devel zlib-devel systemd-devel cargo cmake perl-FindBin
 Ubuntu
@@ -31,11 +31,14 @@ There will be HTTTP/3 versions of curl and h2load under the /opt/bin directory
     cd ..
 
 ## 4. Building trafficserver with HTTP/3 support
+create the installation directory
+
     sudo mkdir -p /opt/ats
     USER=$(whoami) sudo chown $USER: /opt/ats
 gcc configure
 
     cmake -DOPENSSL_ROOT_DIR=/opt/boringssl -DOPENSSL_INCLUDE_DIR=/opt/boringssl/include -Dquiche_ROOT=/opt/quiche -DENABLE_QUICHE=TRUE -DCMAKE_INSTALL_PREFIX=/opt/ats -B build -G Ninja
+clang configure
 
     LUAJIT_CFLAGS=-Wno-unused-command-line-argument CC=/bin/clang CXX=/bin/clang++ CLANG_TIDY=/bin/clang-tidy ../configure --prefix=/opt/ats --enable-ccache --enable-werror --enable-experimental-plugins --enable-example-plugins --with-quiche=/opt/quiche  --with-openssl=/opt/boringssl --enable-asan --enable-expensive-tests
 
