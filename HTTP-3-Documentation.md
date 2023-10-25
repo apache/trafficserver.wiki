@@ -27,25 +27,22 @@ There will be HTTTP/3 versions of curl and h2load under the /opt/bin directory
     git clone git@github.com:apache/trafficserver.git || git clone https://github.com/apache/trafficserver.git
     cd trafficserver
     cd tools
-    ./build_h3_tools.sh
+    BASE=/opt ./build_h3_tools.sh
     cd ..
 
 ## 4. Building trafficserver with HTTP/3 support
-    autoreconf -if
-    mkdir target
-    cd target
     sudo mkdir -p /opt/ats
     USER=$(whoami) sudo chown $USER: /opt/ats
 gcc configure
 
-    ../configure --prefix=/opt/ats --enable-ccache --enable-werror --enable-experimental-plugins --enable-example-plugins --with-quiche=/opt/quiche --enable-expensive-tests --with-openssl=/opt/boringssl
-ASAN and clang configure
+    git clean -xdf; cmake -DOPENSSL_ROOT_DIR=/opt/boringssl -DOPENSSL_INCLUDE_DIR=/opt/boringssl/include -Dquiche_ROOT=/opt/quiche -DENABLE_QUICHE=TRUE -DCMAKE_INSTALL_PREFIX=/opt/ats -B build -G Ninja
 
     LUAJIT_CFLAGS=-Wno-unused-command-line-argument CC=/bin/clang CXX=/bin/clang++ CLANG_TIDY=/bin/clang-tidy ../configure --prefix=/opt/ats --enable-ccache --enable-werror --enable-experimental-plugins --enable-example-plugins --with-quiche=/opt/quiche  --with-openssl=/opt/boringssl --enable-asan --enable-expensive-tests
 
 build and install
 
-    make -j && make install
+    cmake --build build
+    cmake --install build
 
 ## 5. Configuring trafficserver with HTTP/3 support
 You will need to generate TLS certificates (see below) if you don't have any already.  Below is an example configuration that will work with the benchmarking example.
