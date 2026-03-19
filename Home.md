@@ -26,13 +26,14 @@ Welcome to the Apache Traffic Server developer wiki. This is the central hub for
 - [Official Documentation](https://docs.trafficserver.apache.org/)
 - [GitHub Repository](https://github.com/apache/trafficserver)
 - [Issue Tracker](https://github.com/apache/trafficserver/issues)
-- [Mailing Lists](https://trafficserver.apache.org/mailing-lists)
-- [Slack — #traffic-server](https://the-asf.slack.com/)
+- [Downloads](https://trafficserver.apache.org/downloads.html)
+- [Mailing Lists](https://lists.apache.org/list.html?dev@trafficserver.apache.org) — Subscribe: [dev](mailto:dev-subscribe@trafficserver.apache.org), [users](mailto:users-subscribe@trafficserver.apache.org)
+- [Slack — #traffic-server](https://the-asf.slack.com/) ([how to join](https://infra.apache.org/slack.html))
 
 ### Apache Project Resources
 
-- [PMC Responsibilities](http://www.apache.org/dev/pmc.html)
-- [Voting Process](http://www.apache.org/foundation/voting.html)
-- [Release Management](http://www.apache.org/dev/release.html)
-- [License Information](http://www.apache.org/licenses/)
-- [ASF Development Infrastructure](http://www.apache.org/dev/)
+- [PMC Responsibilities](https://www.apache.org/dev/pmc.html)
+- [Voting Process](https://www.apache.org/foundation/voting.html)
+- [Release Management](https://www.apache.org/dev/release.html)
+- [License Information](https://www.apache.org/licenses/)
+- [ASF Development Infrastructure](https://www.apache.org/dev/)
