@@ -6,36 +6,48 @@ This guide covers building Apache Traffic Server from source and setting up a de
 
 You need CMake (3.20+), Ninja, a C++20 compiler (GCC 11+ or Clang 14+), and several libraries. Install the packages for your OS below.
 
-### Fedora / CentOS / RHEL
+### Fedora
 
+```bash
+sudo dnf install -y git cmake ninja-build pkgconfig gcc-c++ openssl-devel \
+  pcre2-devel libcap-devel hwloc-devel ncurses-devel libcurl-devel zlib-devel
 ```
-cmake ninja-build pkgconfig gcc-c++ openssl-devel pcre2-devel
-libcap-devel hwloc-devel ncurses-devel libcurl-devel
+
+### RHEL / Rocky Linux / AlmaLinux 9
+
+```bash
+sudo dnf install -y epel-release
+sudo dnf config-manager --set-enabled crb
+sudo dnf install -y git cmake ninja-build pkgconfig gcc-c++ openssl-devel \
+  pcre2-devel libcap-devel hwloc-devel ncurses-devel libcurl-devel zlib-devel
 ```
 
 ### Ubuntu / Debian
 
-```
-cmake ninja-build pkg-config g++ zlib1g-dev libssl-dev libpcre2-dev
-libcap-dev libhwloc-dev libncurses5-dev libcurl4-openssl-dev
+```bash
+sudo apt-get update
+sudo apt-get install -y git cmake ninja-build pkg-config g++ zlib1g-dev \
+  libssl-dev libpcre2-dev libcap-dev libhwloc-dev libncurses5-dev libcurl4-openssl-dev
 ```
 
 ### Alpine Linux
 
+```bash
+apk add git build-base pcre2-dev openssl-dev cmake ninja linux-headers
 ```
-build-base libexecinfo-dev pcre2-dev libressl-dev cmake ninja linux-headers
-```
+
+> **Note:** Alpine uses musl libc. ATS may have build issues with newer GCC versions on musl.
 
 ### macOS (Homebrew)
 
-```
-cmake ninja pkg-config openssl pcre2
+```bash
+brew install cmake ninja pkg-config openssl pcre2
 ```
 
 ### FreeBSD
 
-```
-cmake ninja devel/gmake devel/pkgconf security/openssl devel/pcre2 devel/hwloc
+```bash
+sudo pkg install -y git cmake ninja pkgconf openssl pcre2 hwloc
 ```
 
 ## Building from Source
