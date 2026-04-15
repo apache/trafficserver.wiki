@@ -2,6 +2,10 @@
 
 Welcome to the Apache Traffic Server developer wiki. This is the central hub for contributor documentation, coding standards, and development processes.
 
+## Community
+
+- [[ATS Summit May 2026]] — Virtual summit, May 20–21 (call for talks open until April 25)
+
 ## Developer Guide
 
 - [[Getting Started]] — Build from source, set up your development environment
