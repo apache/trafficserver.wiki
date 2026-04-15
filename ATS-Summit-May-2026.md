@@ -43,8 +43,3 @@ _The agenda will be published after the call for talks closes._
 | 8:00 – 8:15 | Day 2 kickoff | |
 | TBD | TBD | TBD |
 
-## Past Summits
-
-- [Fall 2017 Summit](https://cwiki.apache.org/confluence/display/TS/ATS+Summit+Fall+2017)
-- [Spring 2016 Summit](https://cwiki.apache.org/confluence/display/TS/ATS+Summit+Spring+2016)
-- [Fall 2015 Summit](https://cwiki.apache.org/confluence/display/TS/ATS+Summit+Fall+2015+Home)
