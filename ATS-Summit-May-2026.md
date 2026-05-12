@@ -16,30 +16,41 @@ Meeting link will be posted here before the event.
 
 ## Planned Topics
 
-- State of ATS and the ATS 11 roadmap
+- ATS 10.1 and 10.2 roadmap
 - AI-assisted code review, development, and debugging
-- CI/testing improvements
+- OpenSSL 4.0 and the OpenSSL APIs migration
+- HTTP/3 in ATS — current status and roadmap
+- Generic protocol logging framework (TLS / HTTP/1.1 / HTTP/2 / HTTP/3)
+- CI / testing improvements
 - Documentation and onboarding
 
 ## Call for Talks
 
-Want to present a talk or propose a topic? Send it to [summits@trafficserver.apache.org](mailto:summits@trafficserver.apache.org) by **April 25, 2026**.
+Want to present a talk or propose a topic? Send it to [summits@trafficserver.apache.org](mailto:summits@trafficserver.apache.org). The agenda below is a rough draft and may shift as additional talks are confirmed.
 
-## Agenda
-
-_The agenda will be published after the call for talks closes._
+## Agenda (Draft)
 
 ### Day 1 — Wednesday, May 20
 
-| Time (Pacific) | Topic | Speaker |
+| Time (Pacific) | Duration | Topic |
 |---|---|---|
-| 8:00 – 8:15 | Welcome and introductions | |
-| TBD | TBD | TBD |
+| 8:00 – 8:15  | 15 min | Welcome and logistics |
+| 8:15 – 8:45  | 30 min | State of ATS — release status, community health |
+| 8:45 – 9:30  | 45 min | ATS 10.1 and 10.2 roadmap |
+| 9:30 – 9:45  | 15 min | Break |
+| 9:45 – 10:30 | 45 min | AI-assisted code review |
+| 10:30 – 11:15 | 45 min | AI-assisted development and debugging |
+| 11:15 – 12:00 | 45 min | OpenSSL 4.0 and the OpenSSL APIs migration |
 
 ### Day 2 — Thursday, May 21
 
-| Time (Pacific) | Topic | Speaker |
+| Time (Pacific) | Duration | Topic |
 |---|---|---|
-| 8:00 – 8:15 | Day 2 kickoff | |
-| TBD | TBD | TBD |
+| 8:00 – 8:15   | 15 min | Day 2 kickoff and recap |
+| 8:15 – 9:00   | 45 min | HTTP/3 in ATS — current status and roadmap |
+| 9:00 – 9:45   | 45 min | Generic protocol logging framework |
+| 9:45 – 10:00  | 15 min | Break |
+| 10:00 – 10:45 | 45 min | CI / testing improvements |
+| 10:45 – 11:30 | 45 min | AI for documentation and onboarding |
+| 11:30 – 12:00 | 30 min | Wrap-up and action items |
 
