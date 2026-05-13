@@ -19,8 +19,9 @@ Meeting link will be posted here before the event.
 - ATS 10.1 and 10.2 roadmap
 - AI-assisted code review, development, and debugging
 - OpenSSL 4.0 and the OpenSSL APIs migration
-- HTTP/3 in ATS — current status and roadmap
+- HTTP/3 in ATS — brief status update
 - Generic protocol logging framework (TLS / HTTP/1.1 / HTTP/2 / HTTP/3)
+- Cripts and the plugin ecosystem
 - CI / testing improvements
 - Documentation and onboarding
 
@@ -47,10 +48,11 @@ Want to present a talk or propose a topic? Send it to [summits@trafficserver.apa
 | Time (Pacific) | Duration | Topic |
 |---|---|---|
 | 8:00 – 8:15   | 15 min | Day 2 kickoff and recap |
-| 8:15 – 9:00   | 45 min | HTTP/3 in ATS — current status and roadmap |
-| 9:00 – 9:45   | 45 min | Generic protocol logging framework |
-| 9:45 – 10:00  | 15 min | Break |
-| 10:00 – 10:45 | 45 min | CI / testing improvements |
-| 10:45 – 11:30 | 45 min | AI for documentation and onboarding |
-| 11:30 – 12:00 | 30 min | Wrap-up and action items |
+| 8:15 – 9:00   | 45 min | Generic protocol logging framework |
+| 9:00 – 9:30   | 30 min | HTTP/3 in ATS — brief status update |
+| 9:30 – 9:45   | 15 min | Break |
+| 9:45 – 10:30  | 45 min | CI / testing improvements |
+| 10:30 – 11:15 | 45 min | AI for documentation and onboarding |
+| 11:15 – 11:45 | 30 min | Cripts and the plugin ecosystem |
+| 11:45 – 12:00 | 15 min | Wrap-up and action items |
 
