@@ -111,8 +111,18 @@ RC=1 cmake --build build -t rel-candidate
 cmake --build build -t release
 ```
 
-There is no `changelog` target in the CMake build; generate the changelog from the GitHub
-Milestone as described in the Release Procedures documentation.
+The CMake build has no `changelog` target, but the script it wrapped is still in the tree. Run it
+directly:
+
+```bash
+./tools/git/changelog.pl -o apache -r trafficserver -m <version> -a <github-token> \
+  > CHANGELOG-<version>
+```
+
+This is the same `tools/git/changelog.pl` that `make changelog` invokes on 9.2.x — only the
+wrapper target is missing, not the tooling. The `-m` argument is the GitHub Milestone name, which
+must match the release version exactly, and `-a` is a GitHub token (without one you will hit the
+API rate limit).
 
 ### Release Targets
 
