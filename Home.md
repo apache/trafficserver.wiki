@@ -4,7 +4,7 @@ Welcome to the Apache Traffic Server developer wiki. This is the central hub for
 
 ## Community
 
-- [[ATS Summit May 2026]] — Virtual summit, May 20–21 (call for talks open until April 25)
+- [[ATS Summit May 2026]] — Record of the May 2026 virtual summit (concluded)
 
 ## Developer Guide
 
@@ -22,6 +22,7 @@ Welcome to the Apache Traffic Server developer wiki. This is the central hub for
 ## Technical References
 
 - [[Architecture Overview]] — Event-driven model, threading, HTTP state machine
+- [[Design Documents]] — Proposals in flight, accepted designs, and how to propose one
 - [[HTTP 3 Documentation]] — Building and benchmarking HTTP/3 support
 - [[Release Process]] — Branches, versioning, and release management
 

@@ -1,8 +1,13 @@
 # ATS Summit — May 2026
 
+> **This event has concluded.** This page is kept as a record of the May 2026 summit.
+> Announcements for future summits go to
+> [dev@trafficserver.apache.org](mailto:dev@trafficserver.apache.org).
+
 ## Overview
 
-The Apache Traffic Server community is holding a virtual summit in May 2026. All contributors, users, and anyone interested in ATS are welcome to attend.
+The Apache Traffic Server community held a virtual summit in May 2026, open to contributors,
+users, and anyone interested in ATS.
 
 ## Details
 
@@ -12,9 +17,7 @@ The Apache Traffic Server community is holding a virtual summit in May 2026. All
 | **Time** | 8:00 AM – 12:00 PM Pacific (two half-days) |
 | **Format** | Virtual |
 
-Meeting link will be posted here before the event.
-
-## Planned Topics
+## Topics
 
 - ATS 10.1 and 10.2 roadmap
 - AI-assisted code review, development, and debugging
@@ -25,11 +28,9 @@ Meeting link will be posted here before the event.
 - CI / testing improvements
 - Documentation and onboarding
 
-## Call for Talks
+## Agenda
 
-Want to present a talk or propose a topic? Send it to [summits@trafficserver.apache.org](mailto:summits@trafficserver.apache.org). The agenda below is a rough draft and may shift as additional talks are confirmed.
-
-## Agenda (Draft)
+The agenda as scheduled:
 
 ### Day 1 — Wednesday, May 20
 

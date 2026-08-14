@@ -10,14 +10,30 @@ ATS uses semantic versioning: **major.minor.patch**
 - **Minor** (e.g., 10.0 → 10.1): New features, backward compatible
 - **Patch** (e.g., 10.1.0 → 10.1.1): Bug fixes and security patches
 
-Current active versions (as of early 2026):
-- **10.1.x** — Latest stable
-- **9.2.x** — Previous LTS
+Where the version is defined depends on the branch's build system:
+
+| Branch | Build system | Version defined in |
+|--------|--------------|--------------------|
+| `9.2.x` | autotools | `configure.ac` — `m4_define([TS_VERSION_S],[9.2.15])` and `m4_define([TS_VERSION_N],[9002015])` |
+| `10.x` and later | CMake | `CMakeLists.txt` — `project(ats VERSION 11.0.0)` |
+
+On 9.2.x both macros must be updated together: `TS_VERSION_S` is the display string and
+`TS_VERSION_N` is the numeric form (major × 1000000 + minor × 1000 + micro).
+
+For the versions that are currently supported and released, see the
+[Downloads page](https://trafficserver.apache.org/downloads.html) and the
+[Release Roadmap](https://docs.trafficserver.apache.org/release-notes/roadmap.en.html).
+Those are the authoritative sources — this wiki deliberately does not duplicate a version
+list, because it goes stale between releases.
 
 ## Release Branches
 
-- **`master`** — Active development, next major/minor release
-- **`9.2.x`**, **`10.0.x`**, **`10.1.x`** — Release branches for maintenance
+- **`master`** — Active development, next major release
+- **`<major>.<minor>.x`** (for example `10.2.x`, `10.1.x`, `9.2.x`) — Maintenance branches
+
+Each maintenance branch is cut from `master` and maintained by a Release Manager. See the
+[branch list on GitHub](https://github.com/apache/trafficserver/branches/all) for what
+currently exists.
 
 All new development goes into `master`. Bug fixes and security patches are backported to active release branches.
 
@@ -48,17 +64,72 @@ Backport PRs:
 
 ## Creating a Release
 
-The release process follows [Apache release guidelines](http://www.apache.org/dev/release.html):
+The authoritative, step-by-step procedure is
+[Release Procedures](https://docs.trafficserver.apache.org/release-notes/release-procedures.en.html)
+in the official documentation. It is maintained alongside the build system, so follow it rather
+than this summary if the two ever disagree.
+
+The outline is the same on every branch:
 
 1. Ensure all intended commits are in the release branch
-2. Update version numbers in `configure.ac` and `trafficserver.spec`
-3. Generate changelog from GitHub Milestone tags (`make changelog`)
+2. Update the version number (see [Version Numbering](#version-numbering) for where it lives)
+3. Generate the changelog from the GitHub Milestone
 4. Commit the changelog and version updates
-5. Generate release candidate tarball (`make rel-candidate`)
+5. Build and sign the release candidate tarball, which also creates the RC tag
 6. Push the RC tag to the repository
-7. Upload tar files for review
-8. Have someone verify the build, SHA checksums, signatures, etc.
+7. Upload the tarballs for review
+8. Have someone independently verify the build, SHA512 checksums, and GPG signatures
 9. Call for a vote on the dev mailing list
+
+**The commands differ by branch, because the build systems differ.** ATS 9.2.x is built with
+autotools; ATS 10 and later are built with CMake. The target *names* are the same in both, so be
+sure you are using the right invocation for the branch you are releasing.
+
+### 9.2.x (autotools)
+
+```bash
+# Generate the changelog (needs a GitHub token)
+make changelog AUTHTOKEN=<github-token>
+
+# Release candidate: tarball + signature + <version>-rc<N> tag
+RC=1 make rel-candidate
+
+# Final release: tarball + signature + <version> tag
+make release
+```
+
+The changelog target runs `tools/git/changelog.pl` against the GitHub Milestone and writes
+`CHANGELOG-<version>`.
+
+### 10.x and later (CMake)
+
+```bash
+# Release candidate: tarball + signature + <version>-rc<N> tag
+RC=1 cmake --build build -t rel-candidate
+
+# Final release: tarball + signature + <version> tag
+cmake --build build -t release
+```
+
+There is no `changelog` target in the CMake build; generate the changelog from the GitHub
+Milestone as described in the Release Procedures documentation.
+
+### Release Targets
+
+Both build systems define the same chain of targets:
+
+| Target | What it does |
+|--------|--------------|
+| `asf-distdir` | Assemble the distribution directory |
+| `asf-dist` | Create the release distribution tarball |
+| `asf-dist-rc` | Create the release candidate tarball |
+| `asf-dist-sign` | Create the release tarball with SHA512 and a detached GPG signature |
+| `asf-dist-sign-rc` | Same, for a release candidate |
+| `release` | `asf-dist-sign` plus a signed `<version>` git tag |
+| `rel-candidate` | `asf-dist-sign-rc` plus a signed `<version>-rc$RC` git tag |
+
+`rel-candidate` reads the RC number from the `RC` environment variable, so `RC=1` produces
+`<version>-rc1`.
 
 ## Voting
 

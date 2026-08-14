@@ -69,11 +69,21 @@ The project includes `CMakePresets.json` with several useful presets:
 
 | Preset | Purpose |
 |--------|---------|
-| `default` | Standard debug build with Ninja, warnings-as-errors |
-| `dev` | Development build with compile_commands.json for IDE integration |
-| `dev-asan` | Development build with AddressSanitizer |
-| `release` | Optimized release build, installs to `/opt/ats` |
-| `autest` | Build configured for running AuTests |
+| `default` | Debug build with Ninja, warnings-as-errors |
+| `dev` | Development build with `compile_commands.json` for IDE integration, installs to `/tmp/ats-dev` |
+| `release` | Optimized release build, installs to `/opt/ats`, experimental plugins on |
+| `asan` | AddressSanitizer enabled |
+| `tsan` | ThreadSanitizer enabled |
+| `dev-asan` | `dev` plus AddressSanitizer — the usual choice for debugging |
+| `hardened` | Hardening flags (`_FORTIFY_SOURCE`, stack protector, PIE, RELRO) |
+| `autest` | Configured for running AuTests, installs to `/tmp/ts-autest` |
+| `autest-uds` | AuTests over Unix domain sockets |
+
+Two further families exist, mostly useful for reproducing other environments:
+
+- **`ci-*`** (`ci-fedora`, `ci-rocky`, `ci-debian`, …) mirror the CI job configurations. See
+  [[Continuous Integration]] for reproducing a CI failure locally.
+- **`branch-*`** (`branch-release`, `branch-debug`, `branch-asan`, …) are used for release branch builds.
 
 ```bash
 # List available presets
