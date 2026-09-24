@@ -1,5 +1,5 @@
 **Community**
-- [[ATS Summit May 2026]]
+- [[Summits]]
 
 **Developer Guide**
 - [[Home]]

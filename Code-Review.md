@@ -101,6 +101,24 @@ Any **committer** can merge any PR after review, with these requirements:
 - If there's an associated issue, verify it will be closed by the merge
 - For backport PRs, only the Release Manager merges to the release branch
 
+## API Changes
+
+Changes to the public plugin API (`include/ts/ts.h`, `include/ts/apidefs.h.in`,
+`include/ts/remap.h`, and the C++ API under `include/tscpp/api/`) get an extra review step,
+because plugins depend on them across releases.
+
+Before merging, post to [dev@trafficserver.apache.org](mailto:dev@trafficserver.apache.org) with:
+
+- A link to the PR (and the issue, if there is one)
+- The problem it solves and why an API change is the right fix
+- The new or changed signatures
+- The semantics: what each call does, its ownership rules, and when it may be called
+- Any ABI or source compatibility impact on existing plugins
+
+Allow a couple of days for comments, and address them on the PR before merging. The PR should also
+add or update the API reference page under `doc/developer-guide/api/functions/` and include tests.
+Using the new API in an example under `example/plugins/` gives plugin authors something to copy.
+
 ## Requesting Reviewers
 
 - Use GitHub's "Reviewers" sidebar to request specific people

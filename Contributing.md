@@ -9,6 +9,43 @@ All contributions to Apache Traffic Server are made via GitHub Pull Requests. Th
 - If you already have code, you can skip the issue and go straight to a PR (see below).
 - An issue is **not required** to submit a PR, but if one exists, reference it.
 
+### Writing a Useful Bug Report
+
+Search the [open issues](https://github.com/apache/trafficserver/issues) first, and if you can,
+reproduce the problem on the latest release or on `master`. Then include:
+
+- The ATS version (`traffic_server -V`) and how it was built (package, or the CMake preset and
+  options you used)
+- The platform: OS and version, architecture, and compiler
+- Every setting you changed from the defaults, especially in `records.yaml`, `remap.config`,
+  and any plugins you load
+- Steps to reproduce, as small as you can make them
+
+**Behavior bugs** (ATS runs but does the wrong thing): give the full client request and the origin
+response headers, what you expected, and what ATS actually did. Debug output for the relevant tags
+helps a lot; see
+[Debug Tags](https://docs.trafficserver.apache.org/en/latest/developer-guide/debugging/debug-tags.en.html).
+
+**Crashes:** include a backtrace of every thread.
+
+- When `traffic_server` crashes, `traffic_crashlog` writes a report with backtraces for all threads
+  to the log directory as `crash-YYYY-MM-DD-HHMMSS.log`. Attach that file.
+- If you have a core file, run `thread apply all bt full` in gdb and attach the output. For
+  optimized builds, rebuilding with a `Debug` build (for example the `dev` CMake preset) makes the
+  backtrace far more useful.
+- If you run ATS under gdb yourself, first tell gdb `handle SIGPIPE nostop noprint pass`, or it
+  will stop on SIGPIPE from normal socket writes, which is not a crash.
+- Demangle C++ symbols (`c++filt`) before pasting, so traces can be searched and compared.
+- Memory errors are easiest to pin down with an ASAN build (the `dev-asan` CMake preset).
+
+See [Debug Builds](https://docs.trafficserver.apache.org/en/latest/developer-guide/debugging/debug-builds.en.html)
+and [Core Dump Analysis](https://docs.trafficserver.apache.org/en/latest/developer-guide/debugging/core-dump-analysis.en.html)
+for more.
+
+Found a security issue? Do not file a public issue. Follow
+[SECURITY.md](https://github.com/apache/trafficserver/blob/master/SECURITY.md), which uses the
+[ASF vulnerability reporting process](https://apache.org/security/#reporting-a-vulnerability).
+
 ### Migrating from Jira
 
 The project previously used Jira for issue tracking. If you encounter an old Jira ticket that's still relevant, create a GitHub Issue with the relevant information and request the Jira ticket be closed.

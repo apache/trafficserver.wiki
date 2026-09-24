@@ -4,7 +4,7 @@ Welcome to the Apache Traffic Server developer wiki. This is the central hub for
 
 ## Community
 
-- [[ATS Summit May 2026]] — Record of the May 2026 virtual summit (concluded)
+- [[Summits]] — Every ATS summit and hackathon since 2009, with slides and recordings
 
 ## Developer Guide
 
@@ -25,6 +25,16 @@ Welcome to the Apache Traffic Server developer wiki. This is the central hub for
 - [[Design Documents]] — Proposals in flight, accepted designs, and how to propose one
 - [[HTTP 3 Documentation]] — Building and benchmarking HTTP/3 support
 - [[Release Process]] — Branches, versioning, and release management
+
+## Where Things Live
+
+- **This wiki** is for how the project works: contributing, review, CI, releases, summits, and
+  design proposals. Committers edit it directly, and it always describes the current process.
+- **The [official documentation](https://docs.trafficserver.apache.org/)** is for the software
+  itself: building, configuration, plugins, and APIs. It lives in `doc/` next to the code, changes
+  through pull requests, and has a version for each release.
+- **The old [Confluence wiki](https://cwiki.apache.org/confluence/display/TS)** is retired and
+  read-only. Each page there links to its replacement.
 
 ## External Resources
 
