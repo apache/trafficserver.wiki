@@ -32,19 +32,19 @@ users, and anyone interested in ATS.
 
 The agenda as scheduled:
 
-### Day 1 — Wednesday, May 20
+### Day 1 — TBD
 
 | Time (Pacific) | Duration | Topic |
 |---|---|---|
 | 8:00 – 8:15  | 15 min | Welcome and logistics |
 | 8:15 – 8:45  | 30 min | State of ATS — release status, community health |
-| 8:45 – 9:30  | 45 min | ATS 10.1 and 10.2 roadmap |
+| 8:45 – 9:30  | 45 min | ATS v10.1, v10.2 & v11 roadmap |
 | 9:30 – 9:45  | 15 min | Break |
 | 9:45 – 10:30 | 45 min | AI-assisted code review |
 | 10:30 – 11:15 | 45 min | AI-assisted development and debugging |
-| 11:15 – 12:00 | 45 min | OpenSSL 4.0 and the OpenSSL APIs migration |
+| 11:15 – 12:00 | 45 min | OpenSSL 4.0 and the OpenSSL APIs migration. Crypto APIs. |
 
-### Day 2 — Thursday, May 21
+### Day 2 — TBD
 
 | Time (Pacific) | Duration | Topic |
 |---|---|---|
