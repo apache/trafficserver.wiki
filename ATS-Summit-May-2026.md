@@ -19,9 +19,9 @@ users, and anyone interested in ATS.
 
 ## Topics
 
-- ATS 10.1 and 10.2 roadmap
+- ATS v10.1, v10.2 & v11 roadmap
 - AI-assisted code review, development, and debugging
-- OpenSSL 4.0 and the OpenSSL APIs migration
+- OpenSSL 4.0 and the OpenSSL APIs migration, crypto APIs
 - HTTP/3 in ATS — brief status update
 - Generic protocol logging framework (TLS / HTTP/1.1 / HTTP/2 / HTTP/3)
 - Cripts and the plugin ecosystem
