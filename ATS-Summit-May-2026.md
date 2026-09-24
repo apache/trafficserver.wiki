@@ -13,7 +13,7 @@ users, and anyone interested in ATS.
 
 | | |
 |---|---|
-| **Dates** | Wednesday, May 20 & Thursday, May 21, 2026 |
+| **Dates** | xxx, TBD & yyy-day, TBD, 2027 |
 | **Time** | 8:00 AM – 12:00 PM Pacific (two half-days) |
 | **Format** | Virtual |
 
