@@ -28,8 +28,13 @@ helps a lot; see
 
 **Crashes:** include a backtrace of every thread.
 
-- When `traffic_server` crashes, `traffic_crashlog` writes a report with backtraces for all threads
-  to the log directory as `crash-YYYY-MM-DD-HHMMSS.log`. Attach that file.
+- On Linux builds with libunwind (`traffic_layout info` shows `TS_USE_REMOTE_UNWINDING` as 1),
+  `traffic_crashlog` writes a report to the log directory as `crash-YYYY-MM-DD-HHMMSS.log`, normally
+  with backtraces for all threads. Attach that file. Other builds write no crash log, so use a core
+  file instead.
+- To get a core file, leave `proxy.config.core_limit` at its default of `-1` and point
+  `kernel.core_pattern` at a directory ATS can write to. If `systemd-coredump` or ABRT owns
+  `core_pattern`, collect the core with `coredumpctl` or ABRT instead.
 - If you have a core file, run `thread apply all bt full` in gdb and attach the output. For
   optimized builds, rebuilding with a `Debug` build (for example the `dev` CMake preset) makes the
   backtrace far more useful.
@@ -39,7 +44,6 @@ helps a lot; see
 - Memory errors are easiest to pin down with an ASAN build (the `dev-asan` CMake preset).
 
 See [Debug Builds](https://docs.trafficserver.apache.org/en/latest/developer-guide/debugging/debug-builds.en.html)
-and [Core Dump Analysis](https://docs.trafficserver.apache.org/en/latest/developer-guide/debugging/core-dump-analysis.en.html)
 for more.
 
 Found a security issue? Do not file a public issue. Follow

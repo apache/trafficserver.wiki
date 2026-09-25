@@ -45,6 +45,9 @@ Each release branch has a designated Release Manager (RM) who:
 - Reviews and merges backport PRs to the release branch
 - Drives the release process (tagging, packaging, voting)
 - Coordinates security fixes
+- Adds their signing key to the project
+  [KEYS](https://dist.apache.org/repos/dist/release/trafficserver/KEYS) file and publishes it to a
+  public key server, before signing their first release
 
 Only the RM should merge PRs to their release branch.
 
