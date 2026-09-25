@@ -116,6 +116,15 @@ Related to #1234
 - Delete your feature branch from your fork (it's safe to do so after merge).
 - If there was an associated issue, verify it was closed.
 
+## Becoming a Committer or PMC Member
+
+Committers and PMC members are elected by the PMC. ATS follows the default
+[ASF governance](https://www.apache.org/foundation/governance/), with one project rule: the
+committer vote and the PMC vote are combined. A candidate who is elected can join as a committer,
+or as both a committer and a PMC member. New PMC members are added to the roster once they accept,
+and the board is notified automatically (see the ASF
+[PMC guide](https://www.apache.org/dev/pmc.html)).
+
 ## Communication Channels
 
 - **Mailing list:** [dev@trafficserver.apache.org](mailto:dev@trafficserver.apache.org) — for design discussions and project decisions

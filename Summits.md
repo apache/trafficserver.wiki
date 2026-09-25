@@ -6,14 +6,20 @@ design discussion, sometimes with a hackathon attached. Summits are announced on
 [the-asf.slack.com](https://the-asf.slack.com/). Talk proposals go to
 summits@trafficserver.apache.org.
 
-Summits up to 2025 were organized on the old Confluence wiki, which is retired. Its pages and every
+Summits up to Spring 2025 were organized on the old Confluence wiki, which is retired. Its pages and every
 attached slide deck stay online, read-only, so the links below keep working.
+
+## Upcoming
+
+The next summit is being planned on [[ATS Summit Planning]], with dates polled on
+[dev@](https://lists.apache.org/thread/477gxhjbsm17ffv5p2s4rz52bnqdpj1j).
 
 ## Past summits and events
 
 | Year | Dates | Where | Page |
 |---|---|---|---|
 | 2026 | May 20–21 | Virtual | [[ATS Summit May 2026]] |
+| 2025 | October 15–16 | Online | [dev@ announcement](https://lists.apache.org/thread/084bblhkq0rtjd6jbh79778pvznb8y89) |
 | 2025 | June 4–5 | Online | [Spring 2025 Summit](https://cwiki.apache.org/confluence/spaces/TS/pages/364349916/Spring+2025+Summit) |
 | 2024 | November 19–21 | Denver, CO | [Fall 2024 Summit](https://cwiki.apache.org/confluence/spaces/TS/pages/323488308/Fall+2024+Summit) |
 | 2024 | May 7–9 | Denver, CO, and remote | [Spring 2024 Summit](https://cwiki.apache.org/confluence/spaces/TS/pages/298781149/Spring+2024+Summit) |
