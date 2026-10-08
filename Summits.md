@@ -11,8 +11,8 @@ attached slide deck stay online, read-only, so the links below keep working.
 
 ## Upcoming
 
-The next summit is being planned on [[ATS Summit Planning]], with dates polled on
-[dev@](https://lists.apache.org/thread/477gxhjbsm17ffv5p2s4rz52bnqdpj1j).
+The next summit is [[ATS Summit December 2026]], December 2–3, 2026, online
+([dev@ announcement](https://lists.apache.org/thread/hxrzs2542qyrkvplzlxhf87g2rsbbbvd)).
 
 ## Past summits and events
 

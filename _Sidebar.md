@@ -1,6 +1,6 @@
 **Community**
 - [[Summits]]
-- [[ATS Summit Planning]]
+- [[ATS Summit December 2026]]
 
 **Developer Guide**
 - [[Home]]

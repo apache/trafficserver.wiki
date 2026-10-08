@@ -5,7 +5,7 @@ Welcome to the Apache Traffic Server developer wiki. This is the central hub for
 ## Community
 
 - [[Summits]] — Every ATS summit and hackathon since 2009, with slides and recordings
-- [[ATS Summit Planning]] — The next summit: draft agenda, dates being polled on dev@
+- [[ATS Summit December 2026]] — The next summit, December 2–3: joining details, call for talks, draft agenda
 
 ## Developer Guide
 
