@@ -33,6 +33,7 @@ and a starting point for design discussions. Talks about ATS 11 work run inside 
 - HTTP/2 to origin
 - Release lines and release cadence
 - AI-assisted development and review
+- Growing ATS adoption
 
 ## Agenda
 
@@ -58,4 +59,5 @@ Draft agenda. It will be final once the talks are in.
 | 9:30 – 9:45   | 15 min | Break |
 | 9:45 – 10:45  | 60 min | Release lines and release cadence |
 | 10:45 – 11:30 | 45 min | AI-assisted development and review |
+| 11:30 – 11:50 | 20 min | Growing ATS adoption: where new users get stuck, and what to fix first |
 | 11:30 – 11:45 | 15 min | Wrap-up and action items |
