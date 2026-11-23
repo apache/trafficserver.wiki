@@ -31,7 +31,7 @@ and a starting point for design discussions. Talks about ATS 11 work run inside 
 - CI: moving to AWS
 - What goes into ATS 11: scope, breaking changes, the YAML configuration work, and a target date
 - HTTP/2 to origin
-- Release lines and release cadence
+- Security and release cycles, release lines and cadence
 - AI-assisted development and review
 - Growing ATS adoption
 
@@ -57,7 +57,7 @@ Draft agenda. It will be final once the talks are in.
 | 8:00 – 8:15   | 15 min | Day 2 kickoff and recap |
 | 8:15 – 9:30   | 75 min | ATS 11, continued: an owner for everything that made the cut |
 | 9:30 – 9:45   | 15 min | Break |
-| 9:45 – 10:45  | 60 min | Release lines and release cadence |
-| 10:45 – 11:30 | 45 min | AI-assisted development and review |
-| 11:30 – 11:50 | 20 min | Growing ATS adoption: where new users get stuck, and what to fix first |
-| 11:30 – 11:45 | 15 min | Wrap-up and action items |
+| 9:45 – 10:30  | 45 min | AI-assisted development and review |
+| 10:30 – 11:00 | 30 min | Growing ATS adoption: where new users get stuck, and what to fix first |
+| 11:00 – 11:45 | 45 min | Security and release cycles, release lines and cadence (Kyle; 2:00 PM Eastern) |
+| 11:45 – 12:00 | 15 min | Wrap-up and action items |
