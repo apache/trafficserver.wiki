@@ -47,24 +47,24 @@ Draft agenda. It will be final once the talks are in. The open discussions have 
 
 | Time (Pacific) | Duration | Topic | Presenter |
 |---|---|---|---|
-| 8:00 – 8:30   | 30 min | State of ATS: release status, community health | Bryan |
-| 8:30 – 9:00   | 30 min | Uranium: urtest and pytest | Brian |
-| 9:00 – 9:30   | 30 min | Doxygen | Josiah |
-| 9:30 – 9:45   | 15 min | Break | |
-| 9:45 – 10:30  | 45 min | CI on GitHub Actions: what moving takes, what it costs, and what changes for PR authors | Evan, Brian |
-| 10:30 – 11:00 | 30 min | HTTP/2 to origin and HTTP/3: where each stands and what each needs to make ATS 11 | Bryan |
-| 11:00 – 11:45 | 45 min | What goes into ATS 11: the current list, breaking changes, YAML configuration, the OpenSSL floor, new candidates (open discussion) | Chris (moderator) |
+| 8:00 – 8:30 | 30 min | **State of ATS**<br><sub>Release status and community health since the last summit.</sub> | Bryan |
+| 8:30 – 9:00 | 30 min | **Uranium: urtest and pytest**<br><sub>Where the move off autest stands, and how to write and run a Uranium test.</sub> | Brian |
+| 9:00 – 9:30 | 30 min | **Doxygen**<br><sub>Doxygen for the ATS source code.</sub> | Josiah |
+| 9:30 – 9:45 | 15 min | **Break** |  |
+| 9:45 – 10:30 | 45 min | **CI on GitHub Actions**<br><sub>What moving CI to GitHub Actions takes, what it costs, and what changes for PR authors. Leave with an owner and a cutover date.</sub> | Evan, Brian |
+| 10:30 – 11:00 | 30 min | **HTTP/2 to origin and HTTP/3**<br><sub>Where each one stands and what each needs to make ATS 11.</sub> | Bryan |
+| 11:00 – 11:45 | 45 min | **What goes into ATS 11: the current list (open discussion)**<br><sub>No slides. The current list goes on screen and the room argues it out: breaking changes, YAML configuration, the OpenSSL floor, new candidates. Ends with a draft cut line to sleep on.</sub> | Chris (moderator) |
 
 ### Day 2: Thursday, December 3
 
 | Time (Pacific) | Duration | Topic | Presenter |
 |---|---|---|---|
-| 8:00 – 8:10   | 10 min | Day 2 kickoff and recap | Chris |
-| 8:10 – 8:40   | 30 min | ATS 11: the cut line, the release timeline, and an owner for each item (open discussion) | Chris (moderator) |
-| 8:40 – 9:10   | 30 min | abuse_shield and its tests | Brian |
-| 9:10 – 9:55   | 45 min | Integrating Suricata into a Distributed Firewall | Susan |
-| 9:55 – 10:10  | 15 min | Break | |
-| 10:10 – 10:30 | 20 min | AI-assisted development and review | Bryan |
-| 10:30 – 11:00 | 30 min | A talk from the Apple team (topic to be confirmed) | Apple team, TBD |
-| 11:00 – 11:45 | 45 min | Security releases and release cadence (open discussion; 2:00 PM Eastern) | Kyle |
-| 11:45 – 12:00 | 15 min | Wrap-up and action items | Chris |
+| 8:00 – 8:10 | 10 min | **Day 2 kickoff and recap**<br><sub>The draft ATS 11 cut line and the CI decision.</sub> | Chris |
+| 8:10 – 8:40 | 30 min | **ATS 11: the cut line, the release timeline, an owner for each item (open discussion)**<br><sub>Lock the list. Set the branch cut, the first RC and the 11.0.0 target. Every item that made the cut leaves with a name on it.</sub> | Chris (moderator) |
+| 8:40 – 9:10 | 30 min | **abuse_shield and its tests**<br><sub>What the plugin does, how its tests cover it, and what is left before it is ready for wider use.</sub> | Brian |
+| 9:10 – 9:55 | 45 min | **Integrating Suricata into a Distributed Firewall**<br><sub>Based on Susan's SuriCon 2026 talk. Suricata, the open-source intrusion detection and prevention engine, runs inside a distributed firewall, and ATS figures prominently in that architecture.</sub> | Susan |
+| 9:55 – 10:10 | 15 min | **Break** |  |
+| 10:10 – 10:30 | 20 min | **AI-assisted development and review**<br><sub>How review panels and lab runs are used on ATS PRs today, and what the project should agree on about AI-written changes.</sub> | Bryan |
+| 10:30 – 11:00 | 30 min | **A talk from the Apple team**<br><sub>Topic to be confirmed.</sub> | Apple team, TBD |
+| 11:00 – 11:45 | 45 min | **Security releases and release cadence (open discussion)**<br><sub>Kyle frames it, then it's open to the room: how often security releases ship and how they are scheduled, which release lines get them, and whether 11.0.0 ships with one. 2:00 PM Eastern.</sub> | Kyle |
+| 11:45 – 12:00 | 15 min | **Wrap-up: decisions, owners, next summit**<br><sub>Read back every decision and owner into the notes doc.</sub> | Chris |
