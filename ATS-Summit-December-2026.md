@@ -53,18 +53,18 @@ Draft agenda. It will be final once the talks are in. The open discussions have 
 | 9:30 – 9:45   | 15 min | Break | |
 | 9:45 – 10:30  | 45 min | CI on GitHub Actions: what moving takes, what it costs, and what changes for PR authors | Evan, Brian |
 | 10:30 – 11:00 | 30 min | HTTP/2 to origin and HTTP/3: where each stands and what each needs to make ATS 11 | Bryan |
-| 11:00 – 11:45 | 45 min | What goes into ATS 11: the current list, breaking changes, YAML configuration, the OpenSSL floor, new candidates (open discussion) | |
+| 11:00 – 11:45 | 45 min | What goes into ATS 11: the current list, breaking changes, YAML configuration, the OpenSSL floor, new candidates (open discussion) | Chris (moderator) |
 
 ### Day 2: Thursday, December 3
 
 | Time (Pacific) | Duration | Topic | Presenter |
 |---|---|---|---|
-| 8:00 – 8:10   | 10 min | Day 2 kickoff and recap | |
-| 8:10 – 8:40   | 30 min | ATS 11: the cut line, the release timeline, and an owner for each item (open discussion) | |
+| 8:00 – 8:10   | 10 min | Day 2 kickoff and recap | Chris |
+| 8:10 – 8:40   | 30 min | ATS 11: the cut line, the release timeline, and an owner for each item (open discussion) | Chris (moderator) |
 | 8:40 – 9:10   | 30 min | abuse_shield and its tests | Brian |
 | 9:10 – 9:55   | 45 min | Integrating Suricata into a Distributed Firewall | Susan |
 | 9:55 – 10:10  | 15 min | Break | |
 | 10:10 – 10:30 | 20 min | AI-assisted development and review | Bryan |
-| 10:30 – 11:00 | 30 min | A talk from the Apple team (topic to be confirmed) | |
+| 10:30 – 11:00 | 30 min | A talk from the Apple team (topic to be confirmed) | Apple team, TBD |
 | 11:00 – 11:45 | 45 min | Security releases and release cadence (open discussion; 2:00 PM Eastern) | Kyle |
-| 11:45 – 12:00 | 15 min | Wrap-up and action items | |
+| 11:45 – 12:00 | 15 min | Wrap-up and action items | Chris |
