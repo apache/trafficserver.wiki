@@ -35,13 +35,14 @@ and a starting point for design discussions. Talks about ATS 11 work run inside 
 - What goes into ATS 11: scope, breaking changes, the YAML configuration work, and a target date
 - abuse_shield and its tests
 - Integrating Suricata into a Distributed Firewall
-- AI-assisted development and review
-- A talk from the Apple team
+- Quick QUIC: the QUIC paths in ATS today
+- New HRW4u features
+- ATS performance scaling
 - Security releases and release cadence
 
 ## Agenda
 
-Draft agenda. It will be final once the talks are in. The open discussions have no slides, just a short framing to start each one.
+The two ATS 11 open discussions have no slides, just a short framing to start each one.
 
 ### Day 1: Wednesday, December 2
 
@@ -64,7 +65,8 @@ Draft agenda. It will be final once the talks are in. The open discussions have 
 | 8:40 – 9:10 | 30 min | **abuse_shield and Udi Table**<br><sub>Automated blocking of abusive clients.</sub> | Brian |
 | 9:10 – 9:55 | 45 min | **Integrating Suricata into a Distributed Firewall**<br><sub>Based on Susan's SuriCon 2026 talk. Suricata, the open-source intrusion detection and prevention engine, runs inside a distributed firewall, and ATS figures prominently in that architecture.</sub> | Susan |
 | 9:55 – 10:10 | 15 min | **Break** |  |
-| 10:10 – 10:30 | 20 min | **AI-assisted development and review**<br><sub>How review panels and lab runs are used on ATS PRs today, and what the project should agree on about AI-written changes.</sub> | Bryan |
-| 10:30 – 11:00 | 30 min | **A talk from the Apple team**<br><sub>Topic to be confirmed.</sub> | Apple team, TBD |
-| 11:00 – 11:45 | 45 min | **Security releases and release cadence (open discussion)**<br><sub>Kyle frames it, then it's open to the room: how often security releases ship and how they are scheduled, which release lines get them, and whether 11.0.0 ships with one. 2:00 PM Eastern.</sub> | Kyle |
+| 10:10 – 10:20 | 10 min | **Quick QUIC**<br><sub>A short tour of the QUIC paths in ATS today.</sub> | Masakazu |
+| 10:20 – 10:30 | 10 min | **New HRW4u features**<br><sub>A short talk on what is new in HRW4u.</sub> | Juan |
+| 10:30 – 11:00 | 30 min | **ATS performance scaling**<br><sub>How ATS scales, with time for questions.</sub> | Chris |
+| 11:00 – 11:45 | 45 min | **Security releases and release cadence**<br><sub>Kyle presents how often security releases ship and how they are scheduled, which release lines get them, and whether 11.0.0 ships with one, then takes questions. 2:00 PM Eastern.</sub> | Kyle |
 | 11:45 – 12:00 | 15 min | **Wrap-up: decisions, owners, next summit**<br><sub>Read back every decision and owner into the notes doc.</sub> | Chris |
