@@ -27,18 +27,18 @@ and a starting point for design discussions. Talks about ATS 11 work run inside 
 
 ## Topics
 
-- State of ATS
-- Uranium: urtest and pytest
-- Doxygen
-- CI on GitHub Actions
-- HTTP/2 to origin and HTTP/3 performance
 - What goes into ATS 11: scope, breaking changes, the YAML configuration work, and a target date
-- abuse_shield and its tests
+- ATS performance scaling
+- HTTP/2 to origin and HTTP/3 performance
 - Integrating Suricata into a Distributed Firewall
+- CI on GitHub Actions
+- Security releases and release cadence
+- abuse_shield and Udi Table
 - Quick QUIC: the QUIC paths in ATS today
 - New HRW4u features
-- ATS performance scaling
-- Security releases and release cadence
+- Uranium: a pytest framework
+- State of ATS
+- Doxygen
 
 ## Agenda
 
