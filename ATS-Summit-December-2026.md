@@ -49,13 +49,13 @@ The two ATS 11 open discussions have no slides, just a short framing to start ea
 
 | Time (Pacific) | Duration | Topic | Presenter | Slides |
 |---|---|---|---|---|
-| 8:00 – 8:30 | 30 min | **State of ATS**<br><sub>Release status and community health since the last summit.</sub> | Bryan | |
+| 8:00 – 8:30 | 30 min | **State of ATS**<br><sub>Release status and community health since the last summit.</sub> | Bryan | [2026_12_State_of_ATS.pdf](https://raw.githubusercontent.com/wiki/apache/trafficserver/slides/2026-12/2026_12_State_of_ATS.pdf) |
 | 8:30 – 9:00 | 30 min | **Uranium: a pytest framework**<br><sub>An overview of automated end to end testing with urtest.</sub> | Brian | [2026_12_Uranium.pdf](https://github.com/user-attachments/files/35766020/2026_12_Uranium.pdf) |
 | 9:00 – 9:30 | 30 min | **Doxygen**<br><sub>Doxygen for the ATS source code.</sub> | Josiah | |
 | 9:30 – 9:45 | 15 min | **Break** |  | |
 | 9:45 – 10:30 | 45 min | **CI on GitHub Actions**<br><sub>What moving CI to GitHub Actions takes, what it costs, and what changes for PR authors. Leave with an owner and a cutover date.</sub> | Evan, Brian | |
 | 10:30 – 10:45 | 15 min | **Quick QUIC**<br><sub>A short tour of the QUIC paths in ATS today, with questions.</sub> | Masakazu | |
-| 10:45 – 11:15 | 30 min | **HTTP/2 to origin and HTTP/3 performance**<br><sub>Where each one stands and what each needs to make ATS 11.</sub> | Bryan | |
+| 10:45 – 11:15 | 30 min | **HTTP/2 to origin and HTTP/3 performance**<br><sub>Where each one stands and what each needs to make ATS 11.</sub> | Bryan | [2026_12_HTTP2_to_origin_and_HTTP3_performance.pdf](https://raw.githubusercontent.com/wiki/apache/trafficserver/slides/2026-12/2026_12_HTTP2_to_origin_and_HTTP3_performance.pdf) |
 | 11:15 – 12:00 | 45 min | **What goes into ATS 11: the current list (open discussion)**<br><sub>No slides. The current list goes on screen and the room argues it out: breaking changes, YAML configuration, the OpenSSL floor, new candidates. Ends with a draft cut line to sleep on.</sub> | Chris (moderator) | |
 
 ### Day 2: Thursday, December 3

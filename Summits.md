@@ -59,8 +59,10 @@ The next summit is [[ATS Summit December 2026]], December 2–3, 2026, online
 
 ## Slides and recordings
 
-Slides are attached to the archived Presentations pages, one per year. The 2019 and 2020 pages
-also link to recordings on YouTube.
+From December 2026 on, slides are linked from each summit's page here, in the Slides column of
+its agenda ([ATS Summit December 2026](ATS-Summit-December-2026)). Earlier slides are attached to
+the archived Presentations pages, one per year. The 2019 and 2020 pages also link to recordings
+on YouTube.
 
 [2024](https://cwiki.apache.org/confluence/spaces/TS/pages/306154013/Presentations+-+2024) · [2023](https://cwiki.apache.org/confluence/spaces/TS/pages/255070560/Presentations+-+2023) · [2022](https://cwiki.apache.org/confluence/spaces/TS/pages/211885742/Presentations+-+2022) · [2021](https://cwiki.apache.org/confluence/spaces/TS/pages/184614934/Presentations+-+2021) · [2020](https://cwiki.apache.org/confluence/spaces/TS/pages/158863592/Presentations+-+2020) · [2019](https://cwiki.apache.org/confluence/spaces/TS/pages/112821251/Presentations+-+2019) · [2018](https://cwiki.apache.org/confluence/spaces/TS/pages/75958509/Presentations+-+2018) · [2017](https://cwiki.apache.org/confluence/spaces/TS/pages/70255385/Presentations+-+2017) · [2016](https://cwiki.apache.org/confluence/spaces/TS/pages/62696116/Presentations+-+2016) · [2015](https://cwiki.apache.org/confluence/spaces/TS/pages/56066455/Presentations+-+2015) · [2014](https://cwiki.apache.org/confluence/spaces/TS/pages/47384310/Presentations+-+2014) · [2013 and earlier](https://cwiki.apache.org/confluence/spaces/TS/pages/47384312/Presentations+-+Older)
 
