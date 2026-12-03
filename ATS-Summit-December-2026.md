@@ -65,7 +65,7 @@ The two ATS 11 open discussions have no slides, just a short framing to start ea
 | 8:00 – 8:10 | 10 min | **Day 2 kickoff and recap**<br><sub>The draft ATS 11 cut line and the CI decision.</sub> | Chris | |
 | 8:10 – 8:40 | 30 min | **ATS 11: the cut line, the release timeline, an owner for each item (open discussion)**<br><sub>Lock the list. Set the branch cut, the first RC and the 11.0.0 target. Every item that made the cut leaves with a name on it.</sub> | Chris (moderator) | |
 | 8:40 – 9:10 | 30 min | **abuse_shield and Udi Table**<br><sub>Automated blocking of abusive clients.</sub> | Brian | |
-| 9:10 – 9:55 | 45 min | **Integrating Suricata into a Distributed Firewall**<br><sub>Based on Susan's SuriCon 2026 talk. Suricata, the open-source intrusion detection and prevention engine, runs inside a distributed firewall, and ATS figures prominently in that architecture.</sub> | Susan | |
+| 9:10 – 9:55 | 45 min | **Integrating Suricata into a Distributed Firewall**<br><sub>Based on Susan's SuriCon 2026 talk. Suricata, the open-source intrusion detection and prevention engine, runs inside a distributed firewall, and ATS figures prominently in that architecture.</sub> | Susan | [Aviatrix DCF ATS 2026 talk.pdf](https://github.com/user-attachments/files/35834537/Aviatrix.DCF.ATS.2026.talk.pdf) |
 | 9:55 – 10:10 | 15 min | **Break** |  | |
 | 10:10 – 10:20 | 10 min | **New HRW4u features**<br><sub>A short talk on what is new in HRW4u.</sub> | Juan | |
 | 10:20 – 11:00 | 40 min | **ATS performance scaling**<br><sub>How ATS scales, with time for questions.</sub> | Chris | |
